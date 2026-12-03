@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Connect MiniMax Code (bili bridge)",
+    "description": "Fork of dsh-connect-minimaxcode (MIT, © 2026 Jiafeng Xu) with bili 桥接：仅文本对话经本机 loopback shim 与 bili 隧道转发，其余接口保持直连。复用桌面 App 登录态，或用 OAuth 设备码自己登录；带实时模型目录、每日签到，以及跟随所选模型显示的积分余额与到期提示。"
+  }
+}

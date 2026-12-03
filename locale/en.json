@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Connect MiniMax Code (bili bridge)",
+    "description": "Fork of dsh-connect-minimaxcode (MIT, © 2026 Jiafeng Xu) with a bili bridge: only text chat is tunnelled through a local loopback shim; all other endpoints stay direct. Reuse the desktop app's sign-in or sign in with an OAuth device code, with a live model catalog, daily check-in, and credit balance."
+  }
+}
